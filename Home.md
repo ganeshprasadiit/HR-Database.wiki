@@ -30,15 +30,15 @@
 2.	What are Column Aliases
 3.	What are Joins
 4.	Types of Joins
-a.	Inner Join
-b.	Left Outer Join
-c.	Right Outer Join
-d.	Full Outer Join
-e.	Natural Join
-f.	Cartesian or Cross Join
-g.	Self Join
-h.	Joining many tables
-i.	Alternative Join syntax
+a.	* * Inner Join
+* * b.	Left Outer Join
+* * c.	Right Outer Join
+* * d.	Full Outer Join
+* * e.	Natural Join
+* * f.	Cartesian or Cross Join
+* * g.	Self Join
+* * h.	Joining many tables
+* * i.	Alternative Join syntax
 ## Subqueries
 1.	Introduction to subqueries
 2.	Single Row subquery
