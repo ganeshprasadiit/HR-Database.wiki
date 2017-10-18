@@ -1,0 +1,1 @@
+http://businessintelligence.ittoolbox.com/groups/technical-functional/cognos8-l/dynamic-sorting-of-columns-using-prompts-2602424
