@@ -1,4 +1,4 @@
-![](\\emea.ad.jpmorganchase.com\xbus\xb\emvdihome84\V708921\jpmDesk\Desktop\12.png)# Course Contents
+# Course Contents
 ## Installation and Setup
 1.	Installing Oracle 12c and Setting up
 2.	Setting up Sample Database
